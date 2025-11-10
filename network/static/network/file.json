@@ -1,0 +1,26 @@
+[
+  {
+    "id": 52,
+    "poster": "Alpha",
+    "post": "Hello from Alpha",
+    "timestamp": "May 14 2021, 07:55 PM"
+  },
+  {
+    "id": 51,
+    "poster": "Bravo",
+    "post": "It is my turn now as Bravo!",
+    "timestamp": "May 14 2021, 07:54 PM"
+  },
+  {
+    "id": 50,
+    "poster": "Charlie",
+    "post": "Hello My first Post",
+    "timestamp": "May 14 2021, 07:53 PM"
+  },
+  {
+    "id": 49,
+    "poster": "Chralie",
+    "post": "I am going out of the town and retunr tomorrow",
+    "timestamp": "May 14 2021, 07:43 PM"
+  }
+]

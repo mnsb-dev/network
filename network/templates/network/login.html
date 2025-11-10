@@ -1,0 +1,27 @@
+{% extends 'network/layout.html' %}
+
+{% block body %}
+
+<div class="login-form col">
+<form action="{% url 'login_user' %}" method="post">
+    {% csrf_token %}
+                    <div  class=" card col border border-white shadow-lg p-3 mb-5 bg-white ">
+                       <div class="header">
+                        <h3>Login</h3>
+                       </div>
+                       
+                       <input name="username" class="username-input" type="text" placeholder="Type your username">
+                       <input name="password" class="password-input" type="password" placeholder="Type your password">
+                       <div class="footer">
+                           <button class="loginbutton btn btn-primary">Login</button>
+                       </div>
+                       <div>{{ message }}</div>
+                           <div>
+                            <p class="register">Not registered yet? <a href="{% url 'register_user' %}">Register</a></p>
+                           </div>
+                    </div>
+                    
+                  </form>
+                </div>
+
+{% endblock %}

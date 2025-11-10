@@ -1,0 +1,154 @@
+body
+{
+    background-color: #e1e3e7;
+}
+.card
+{
+    margin-top: 20px;
+    border-radius: 10px;
+    
+}  
+.col
+{
+    border-radius: 10px;
+}
+.postbutton
+{
+    width: 200px;
+    margin-top: 10px;
+    margin-bottom: -10px;
+    background-color: #395c91;
+}
+.header
+{
+    display: flex;
+    justify-content: flex-start;
+}
+.titleimage
+{
+    width: 50px;
+    height: 50px;
+}
+.title
+{
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.time
+{
+    font-size: 12px;
+    /*margin-top: -18px;*/
+    font-weight: lighter;
+    /*font-family: "Jura", serif;*/
+}
+.body
+{
+    font-family: "Cutive Mono", serif;
+    font-weight: bold;
+}
+.likecounter
+{
+    margin-bottom: -10px;
+}
+.footer
+{
+    display: flex;
+    justify-content: center;
+    margin-bottom: -20px;
+}
+.like, .edit 
+{
+    display: flex;
+    justify-content: center;
+    margin-left: 30%;
+    margin-right: 30%;
+    font-weight: bold;
+    cursor: pointer;
+}
+.textarea
+{
+    width: 100%;
+    font-family: "Cutive Mono", serif;
+}
+.main
+{
+    /*border: solid red 1px;*/
+}
+.postbar
+{
+    /*border: solid green 1px;*/
+}
+.sidebar
+{
+    /*border: solid green 1px;*/
+    width: 300px;
+    height: max-content;
+    padding-top: 10px;
+}
+@media only screen and (max-width: 770px) {
+  .sidebar
+    {
+        /*border: solid green 1px;*/
+        width: 100%;
+        margin-top: 50px;
+        padding-top: 10px;
+    }
+}
+.profileimage
+{
+    width: 200px;
+    height: 200px;
+}
+.profile-title
+{
+    text-align: center;
+    font-weight: bold;
+}
+.followbutton
+{
+    width: 100%;
+}
+
+.login-form
+{
+    width: 50%;
+    margin-left: 25%;
+}
+
+.username-input, .password-input
+{
+    margin: 10px;
+}
+.loginbutton
+{
+    margin-bottom: 15px;
+}
+.register
+{
+    text-align: center;
+    margin-top: 20px;
+}
+.registration-form
+{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 20px;
+}
+#card-holder
+{
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

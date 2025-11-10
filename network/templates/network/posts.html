@@ -1,0 +1,85 @@
+{% extends 'network/layout.html' %}
+
+{% block body %}
+
+ <div class="container">
+            <div class="row main">
+               <div class="sidebar card border border-white shadow-lg p-3 mb-5 bg-white ">
+                   <img src="https://image.shutterstock.com/image-vector/human-icon-people-picture-profile-260nw-1013500675.jpg" class="rounded mx-auto d-block profileimage" alt="...">
+                   <p class="profile-title">Name</p>
+                   <button  class="followbutton btn btn-secondary">Follow</button>
+                     <table class="table border-less">
+                          <thead>
+                            <tr>
+                              <th scope="col">Followers</th>
+                              <th class="followers-counter" scope="col">0</th>
+                            </tr>
+                            <tr>
+                              <th>Following</th>
+                              <th class="following-counter">0</th>
+                            </tr>
+                            <tr>
+                              <th>Posts</th>
+                              <th class="posts-counter">0</th>
+                            </tr>
+                          </thead>
+                     </table>
+               </div> 
+               
+        <div class="col postbar">
+            
+            <div class="posttextarea ">
+                        
+                        <div  class="card col border border-white shadow-lg p-3 mb-5 bg-white">
+                           <textarea class="textarea" placeholder="What are you thinking about?"></textarea>
+                           <div class="footer">
+                               <div class="like">
+                                   <p class="btn btn-primary postbutton">Post</p>
+                               </div>
+                           </div>
+                       </div>
+                    </div>
+
+            <div id="card-holder" class="col">
+ 
+                
+                   <!--<div  class=" card col border border-white shadow-lg p-3 mb-5 bg-white ">-->
+                   <!--    <div class="header">-->
+                   <!--     <img class="titleimage" src="https://st3.depositphotos.com/15648834/17930/v/600/depositphotos_179308454-stock-illustration-unknown-person-silhouette-glasses-profile.jpg" />-->
+                   <!--    <p class="title">Title</p>-->
+                   <!--    </div>-->
+                       
+                   <!--    <p class="time">12:00 PM</p>-->
+                   <!--    <p class="body">Body</p>-->
+                   <!--    <div class="footer">-->
+                   <!--        <div class="like">-->
+                   <!--            <p>Like</p>-->
+                   <!--        </div>-->
+                   <!--        <div class="edit">-->
+                   <!--            <p>Edit</p>-->
+                   <!--        </div>-->
+                   <!--    </div>-->
+                   <!--</div>-->
+
+                   
+            </div>
+            
+            
+            <nav class="pagination-nav" aria-label="...">
+                  <ul class="pagination">
+                   <!--here go the pagination pages-->
+                  </ul>
+            </nav>
+            
+            
+            
+            
+            
+            </div>
+        </div>
+    
+    </div>
+
+
+
+{% endblock %}

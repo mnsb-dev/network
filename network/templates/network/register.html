@@ -1,0 +1,16 @@
+{% extends 'network/layout.html' %}
+{% load crispy_forms_tags %}
+{% block body %}
+
+<div class="registration-form">
+    <p style="text-align: center; font-weight: bold">{{message}}</p>
+    <form action="{% url 'register_user' %}" method="post">
+        {% csrf_token %}
+        {{ registerform|crispy }}
+        <input class="btn btn-success" type="submit" value="Register">
+    </form>
+</div>
+
+
+
+{% endblock %}
